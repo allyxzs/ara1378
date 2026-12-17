@@ -1,0 +1,77 @@
+{
+  "entities": [
+    {
+      "name": "Saci",
+      "region": "Southeast",
+      "traits": [
+        "trickster",
+        "one-legged",
+        "whirlwind"
+      ],
+      "motifs": [
+        "forest",
+        "night"
+      ]
+    },
+    {
+      "name": "Curupira",
+      "region": "Amazon Basin",
+      "traits": [
+        "forest guardian",
+        "reversed feet"
+      ],
+      "motifs": [
+        "forest",
+        "protection"
+      ]
+    },
+    {
+      "name": "Caipora",
+      "region": "Northeast",
+      "traits": [
+        "forest guardian",
+        "rider"
+      ],
+      "motifs": [
+        "forest",
+        "animals"
+      ]
+    },
+    {
+      "name": "Iara",
+      "region": "Amazon Basin",
+      "traits": [
+        "river singer",
+        "enchanter"
+      ],
+      "motifs": [
+        "river",
+        "night"
+      ]
+    },
+    {
+      "name": "Boto",
+      "region": "Amazon Basin",
+      "traits": [
+        "shape-shifter",
+        "enchanter"
+      ],
+      "motifs": [
+        "river",
+        "festival"
+      ]
+    },
+    {
+      "name": "Headless Mule",
+      "region": "Southeast",
+      "traits": [
+        "night rider",
+        "cursed"
+      ],
+      "motifs": [
+        "night",
+        "fire"
+      ]
+    }
+  ]
+}
