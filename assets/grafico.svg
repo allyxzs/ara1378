@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#0b0618"/>
+<text x="40" y="48" font-size="26" font-weight="bold" fill="#f3efff">ARA 1378 — Folklore Explorer · curiosity score</text>
+<text x="40" y="102" font-size="16" fill="#c4b5fd">Saci</text>
+<rect x="330" y="84" width="442" height="24" rx="12" fill="#a78bfa"/>
+<text x="784" y="102" font-size="16" fill="#f3efff">85.0</text>
+<text x="40" y="154" font-size="16" fill="#c4b5fd">Iara</text>
+<rect x="330" y="136" width="338" height="24" rx="12" fill="#a78bfa"/>
+<text x="680" y="154" font-size="16" fill="#f3efff">65.0</text>
+<text x="40" y="206" font-size="16" fill="#c4b5fd">Caipora</text>
+<rect x="330" y="188" width="260" height="24" rx="12" fill="#a78bfa"/>
+<text x="602" y="206" font-size="16" fill="#f3efff">50.0</text>
+<text x="40" y="258" font-size="16" fill="#c4b5fd">Curupira</text>
+<rect x="330" y="240" width="260" height="24" rx="12" fill="#a78bfa"/>
+<text x="602" y="258" font-size="16" fill="#f3efff">50.0</text>
+<text x="40" y="310" font-size="16" fill="#c4b5fd">Headless Mule</text>
+<rect x="330" y="292" width="260" height="24" rx="12" fill="#a78bfa"/>
+<text x="602" y="310" font-size="16" fill="#f3efff">50.0</text>
+<text x="40" y="362" font-size="16" fill="#c4b5fd">Boto</text>
+<rect x="330" y="344" width="182" height="24" rx="12" fill="#a78bfa"/>
+<text x="524" y="362" font-size="16" fill="#f3efff">35.0</text>
+</svg>
